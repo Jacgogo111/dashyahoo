@@ -1,0 +1,1 @@
+web: gunicorn dash_stock_app:server
